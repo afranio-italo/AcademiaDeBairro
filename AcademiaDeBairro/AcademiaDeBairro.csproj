@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>AcademiaDeBairro</RootNamespace>
+    <AssemblyName>AcademiaDeBairro</AssemblyName>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Prefer32Bit>false</Prefer32Bit>
+    <ApplicationIcon>Imagens\icone.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Text.Json" Version="8.0.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="FormSplash.resx"><DependentUpon>FormSplash.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Update="FormPrincipal.resx"><DependentUpon>FormPrincipal.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Update="FormCadastro.resx"><DependentUpon>FormCadastro.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Update="FormListagem.resx"><DependentUpon>FormListagem.cs</DependentUpon></EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="FormSplash.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="FormSplash.Designer.cs"><DependentUpon>FormSplash.cs</DependentUpon></Compile>
+    <Compile Update="FormPrincipal.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="FormPrincipal.Designer.cs"><DependentUpon>FormPrincipal.cs</DependentUpon></Compile>
+    <Compile Update="FormCadastro.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="FormCadastro.Designer.cs"><DependentUpon>FormCadastro.cs</DependentUpon></Compile>
+    <Compile Update="FormListagem.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="FormListagem.Designer.cs"><DependentUpon>FormListagem.cs</DependentUpon></Compile>
+  </ItemGroup>
+
+</Project>
